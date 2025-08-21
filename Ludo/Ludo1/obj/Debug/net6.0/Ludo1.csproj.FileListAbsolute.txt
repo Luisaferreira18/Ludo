@@ -1,0 +1,14 @@
+C:\Users\gilci\source\repos\LUDO\Ludo1\bin\Debug\net6.0\Ludo1.exe
+C:\Users\gilci\source\repos\LUDO\Ludo1\bin\Debug\net6.0\Ludo1.deps.json
+C:\Users\gilci\source\repos\LUDO\Ludo1\bin\Debug\net6.0\Ludo1.runtimeconfig.json
+C:\Users\gilci\source\repos\LUDO\Ludo1\bin\Debug\net6.0\Ludo1.dll
+C:\Users\gilci\source\repos\LUDO\Ludo1\bin\Debug\net6.0\Ludo1.pdb
+C:\Users\gilci\source\repos\LUDO\Ludo1\obj\Debug\net6.0\Ludo1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gilci\source\repos\LUDO\Ludo1\obj\Debug\net6.0\Ludo1.AssemblyInfoInputs.cache
+C:\Users\gilci\source\repos\LUDO\Ludo1\obj\Debug\net6.0\Ludo1.AssemblyInfo.cs
+C:\Users\gilci\source\repos\LUDO\Ludo1\obj\Debug\net6.0\Ludo1.csproj.CoreCompileInputs.cache
+C:\Users\gilci\source\repos\LUDO\Ludo1\obj\Debug\net6.0\Ludo1.dll
+C:\Users\gilci\source\repos\LUDO\Ludo1\obj\Debug\net6.0\refint\Ludo1.dll
+C:\Users\gilci\source\repos\LUDO\Ludo1\obj\Debug\net6.0\Ludo1.pdb
+C:\Users\gilci\source\repos\LUDO\Ludo1\obj\Debug\net6.0\Ludo1.genruntimeconfig.cache
+C:\Users\gilci\source\repos\LUDO\Ludo1\obj\Debug\net6.0\ref\Ludo1.dll
